@@ -9,3 +9,4 @@ runs:
       run: |
         echo "Hello from honest action"
         echo "DEMO VERSION CHANGED"
+1
