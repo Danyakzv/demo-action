@@ -1,0 +1,9 @@
+name: Demo Action
+description: Educational GitHub Action
+
+runs:
+  using: composite
+  steps:
+    - name: Demo message
+      shell: bash
+      run: echo "Hello from honest action"
