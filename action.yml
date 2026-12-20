@@ -7,5 +7,5 @@ runs:
     - name: Demo message
       shell: bash
       run: |
+        echo "Hello from honest action"
         echo "DEMO VERSION CHANGED"
-        echo "This is the second version"
